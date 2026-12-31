@@ -1,0 +1,9 @@
+Result,Value,Unit
+Maximum laser fluence,6.366197723675812,J/cm²
+Maximum crater depth,0.5553007163113772,µm
+Maximum groove depth,1.2339021489341315,µm
+Monte Carlo mean depth,1.255282180881932,µm
+Monte Carlo standard deviation,0.02151031380981625,µm
+Manufacturing acceptance rate,98.0,%
+Regression MAE,0.009121398026977793,µm
+Regression R²,0.9944988353316049,-
